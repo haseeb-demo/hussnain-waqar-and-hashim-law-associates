@@ -1,0 +1,9 @@
+# /Hussnain Waqar and Hashim Law Associates/
+
+Canonical Origin: https://haseeb-demo.github.io/hussnain-waqar-and-hashim-law-associates
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/hussnain-waqar-and-hashim-law-associates/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/hussnain-waqar-and-hashim-law-associates/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/hussnain-waqar-and-hashim-law-associates/robots.txt): Crawler rules and permissions.
